@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>激荡春水_激荡春水品牌官网_激荡春水春水玩法体验</title>
+<meta name="description" content="激荡春水品牌官网，专注春日水面生活方式：激荡春水玩法路线、装备清单、水文提示与社群活动，带你读懂春水激荡之间每一处乐趣。">
+<meta name="keywords" content="激荡春水,激荡春水官网,春水激荡,激荡春水玩法,激荡春水体验">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="激荡春水_激荡春水品牌官网_激荡春水春水玩法体验">
+<meta property="og:description" content="激荡春水品牌官网，春日水面生活方式指南与体验路线。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f7a;
+  --brand-dark:#0a4d56;
+  --brand-light:#2f9ea8;
+  --accent:#e8833a;
+  --accent-soft:#f6c9a1;
+  --ink:#16262a;
+  --ink-2:#3c5157;
+  --line:#d5e3e6;
+  --bg:#f2f8f8;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(10,77,86,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#7fd3da,var(--brand) 62%,var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(15,111,122,.35);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.22em;color:var(--ink-2);text-transform:uppercase}
+
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+  min-width:44px;min-height:44px;
+}
+.nav{margin:0;padding:0;list-style:none;display:flex;gap:.3rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover{background:#dff0f2;color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#083b43 0%,#0f6f7a 46%,#2f9ea8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.5rem 0 4rem}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9b6}
+.hero p.lead{font-size:1.06rem;color:#e4f5f6;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,131,58,.35)}
+.btn-primary:hover{background:#d97320;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.5rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd9b6}
+.hero-stats span{font-size:.82rem;color:#cfeaec}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-dark);letter-spacing:.01em}
+.sec-head p{margin:0;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+.alt-bg{background:#e8f3f4}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(10,77,86,.16);border-color:var(--brand-light)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;background:#dff0f2;color:var(--brand-dark);
+  padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;font-weight:600;
+}
+.feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.feature .card{display:flex;flex-direction:column}
+.feature img{border-radius:10px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover}
+
+/* filter bar */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8aa3a8}
+.search-box .icon{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:.95rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.empty-note{font-size:.9rem;color:var(--ink-2);padding:1.5rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:180px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:0 12px 28px rgba(10,77,86,.15);transform:translateY(-3px)}
+.news-item img{height:100%;object-fit:cover;min-height:130px}
+.news-body{padding:1.1rem 1.3rem 1.1rem 0}
+.news-body h3{margin:0 0 .5rem;font-size:1.06rem;color:var(--brand-dark)}
+.news-body p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-2)}
+.news-meta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;font-size:.82rem;color:#6d868c}
+.like-btn,.fav-btn,.copy-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fff1e5;border-color:var(--accent-soft);color:#b35c14}
+.fav-btn.saved{background:#e3f5f7;border-color:var(--brand-light);color:var(--brand-dark)}
+
+/* quote strip */
+.strip{
+  background:linear-gradient(100deg,var(--brand-dark),var(--brand));color:#eaf7f8;
+  border-radius:18px;padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.strip blockquote{margin:0;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.7;font-weight:600}
+.strip cite{display:block;font-style:normal;font-size:.88rem;color:#b9e2e6;margin-top:.7rem;font-weight:400}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.8rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* footer */
+.site-footer{background:#0b3f47;color:#c9e5e8;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9cdd2}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9e5e8}
+.site-footer a:hover{color:#ffd9b6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb8be}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,37,42,.6);display:grid;place-items:center;padding:1.2rem;
+  z-index:130;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-backdrop.open{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  transform:translateY(12px);transition:.25s;
+}
+.modal-backdrop.open .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .7rem;color:var(--brand-dark)}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:.7rem 0 .3rem;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal textarea{min-height:5rem;resize:vertical}
+.btn-soft{background:#e3f5f7;color:var(--brand-dark);border-color:transparent}
+.btn-soft:hover{background:#cfeaee}
+
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:100;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(15,111,122,.4);
+  opacity:0;pointer-events:none;transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .strip{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 0;display:none;
+    box-shadow:0 14px 24px rgba(10,77,86,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{border-radius:0;padding:.8rem 1.4rem}
+  .site-header{position:sticky}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{min-height:190px}
+  .news-body{padding:0 1.1rem 1.1rem}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .strip{padding:1.5rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.7rem}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .logo small{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="激荡春水 品牌首页">
+      <span class="mark" aria-hidden="true">春</span>
+      <span>激荡春水<small>SPRING WATER</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#routes">玩法路线</a></li>
+        <li><a href="#journal">春水志</a></li>
+        <li><a href="#gear">装备清单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Spring Water Brand</span>
+        <h1 id="heroTitle">激荡春水，让每一段水面都<em>有回响</em></h1>
+        <p class="lead">激荡春水是一个围绕春日水面展开的生活方式品牌。我们记录河水初涨时的细浪、湖面残留的薄冰，以及沿水而行的脚步。从玩法路线到装备清单，从水文提示到社群活动，激荡春水希望把春水之间那些值得停留的瞬间，交给真正愿意下水的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看玩法路线</a>
+          <a class="btn btn-ghost" href="#journal">阅读春水志</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>条精选水岸路线</span></div>
+          <div><b>36</b><span>篇春水志纪实</span></div>
+          <div><b>2800+</b><span>位同行者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=900&q=70" alt="春日湖面上激荡的波纹与远处山影" loading="eager" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="aboutTitle">激荡春水相信，水面的变化本身就是一份邀请</h2>
+        <p>春水初生，水温尚低，流速却在悄悄加快。激荡春水把这份正在发生的变化当作品牌的原点：我们不做惊险的挑战，也不鼓励盲目的冒险，而是以可核验的水文信息、可复用的装备经验和可分享的同行记录，帮助更多人安全地进入春水、理解春水、并留下关于春水的记忆。</p>
+      </div>
+
+      <div class="feature">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=640&q=65" alt="春季河道两岸新绿与流动的春水" loading="lazy">
+          <span class="tag">看得懂水</span>
+          <h3>以水位与流速为共同语言</h3>
+          <p>每条路线都附带水位区间提示和流速说明，让激荡春水线路的可进入性一目了然。我们不承诺“随时可玩”，只承诺把当天的水情讲清楚，剩下的决定权交还给同行者。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=65" alt="清晨薄雾笼罩的平静湖面春水景象" loading="lazy">
+          <span class="tag">走得进去</span>
+          <h3>把路线拆成普通人能走的片段</h3>
+          <p>激荡春水的路线从不追求长度示范。我们把一段水岸拆成两小时以内的小片段，标明下水点、补给点和撤离点，让第一次接触春水的人也能找到属于自己的节奏。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=65" alt="水岸木栈道与晨光中的远山" loading="lazy">
+          <span class="tag">留得下来</span>
+          <h3>用记录延长一次激荡的余韵</h3>
+          <p>每一次激荡春水的出行，都会在春水志里留下水位、天气与感受的三行笔记。这些并不宏大的记录，构成了品牌最诚实的资产，也是后来者判断“今天该不该下水”的依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" class="alt-bg" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">玩法路线</span>
+        <h2 id="routesTitle">激荡春水精选路线：按水情与体能自由筛选</h2>
+        <p>下面这些路线都经过激荡春水团队的实地复核。你可以用关键词搜索，也可以按类型筛选；每条卡片的点赞与收藏都会即时响应，方便你先记下心动的那一段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="routeSearch">搜索激荡春水路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索路线，例如：湖泊、轻舟、晨间" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="路线类型筛选">
+          <button class="chip active" data-filter="全部">全部</button>
+          <button class="chip" data-filter="湖泊">湖泊</button>
+          <button class="chip" data-filter="河道">河道</button>
+          <button class="chip" data-filter="轻舟">轻舟</button>
+          <button class="chip" data-filter="岸边">岸边</button>
+        </div>
+      </div>
+      <p class="result-note" id="routeNote">共找到 6 条激荡春水路线</p>
+
+      <div class="grid grid-3" id="routeGrid">
+
+        <article class="card route-card" data-type="湖泊" data-keywords="湖泊 晨间 静水 划桨">
+          <span class="tag">湖泊 · 静水</span>
+          <h3>晨雾湖面慢划</h3>
+          <p>适合第一次进入春水的同行者。水面开阔、风浪小，清晨六点半至八点是最安静的窗口，能看到薄雾贴着水皮移动的样子。</p>
+          <div class="news-meta">
+            <button class="like-btn" type="button" data-count="128">👍 <span class="num">128</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card route-card" data-type="河道" data-keywords="河道 缓流 草岸 步行">
+          <span class="tag">河道 · 缓流</span>
+          <h3>堤岸缓流步行线</h3>
+          <p>沿春水上游堤岸行走约三点二公里，全程无高差。每隔八百米设有一处平坦草岸，适合停下来听水，也适合拍照记录水色变化。</p>
+          <div class="news-meta">
+            <button class="like-btn" type="button" data-count="96">👍 <span class="num">96</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card route-card" data-type="轻舟" data-keywords="轻舟 激荡 浪花 技巧">
+          <span class="tag">轻舟 · 技巧</span>
+          <h3>浅滩激荡体验段</h3>
+          <p>一段约四百米的浅滩，水流带来连续小浪花。激荡春水建议使用宽头桨并佩戴干包，体验对象为有基础划行经验者，水位过高时关闭。</p>
+          <div class="news-meta">
+            <button class="like-btn" type="button" data-count="214">👍 <span class="num">214</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card route-card" data-type="岸边" data-keywords="岸边 芦苇 观鸟 静坐">
+          <span class="tag">岸边 · 观察</span>
+          <h3>芦苇湾观鸟静坐</h3>
+          <p>不需要任何水上装备，只要一只折叠凳和一副望远镜。春水回暖后芦苇开始返青，候鸟停留时间短，清晨与傍晚各有一段活跃期。</p>
+          <div class="news-meta">
+            <button class="like-btn" type="button" data-count="77">👍 <span class="num">77</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card route-card" data-type="湖泊" data-keywords="湖泊 落日 长堤 摄影">
+          <span class="tag">湖泊 · 落日</span>
+          <h3>长堤落日水线</h3>
+          <p>一条贴着长堤行走的水线，下午四点后光线变暖，水面被切成一层层的金边。逆风时不建议靠近堤外一侧，请随品牌路标折返。</p>
+          <div class="news-meta">
+            <button class="like-btn" type="button" data-count="153">👍 <span class="num">153</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card route-card" data-type="河道" data-keywords="河道 亲子 浅水 木桥">
+          <span class="tag">河道 · 亲子</span>
+          <h3>木桥浅水亲子段</h3>
+          <p>水深普遍不足膝盖，河床平缓，两岸有围栏。适合家长带着孩子认识春水：看蝌蚪、听水流、认识三种水草的名字。</p>
+          <div class="news-meta">
+            <button class="like-btn" type="button" data-count="188">👍 <span class="num">188</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的激荡春水路线，试着换一个关键词或切换类型。</p>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">春水志</span>
+        <h2 id="journalTitle">记录激荡春水的每一次出发</h2>
+        <p>春水志是激荡春水的公开笔记。这里没有夸张的标题，只有水位、风向和当时的心情。你可以在下方直接复制链接分享，也可以展开阅读摘要。</p>
+      </div>
+
+      <ul class="list">
+        <li class="news-item">
+          <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?auto=format&fit=crop&w=520&q=65" alt="春季山谷间奔流的清澈春水" loading="lazy">
+          <div class="news-body">
+            <span class="tag">水文观察</span>
+            <h3>三月末的水位回升，比往年早了四天</h3>
+            <p>激荡春水的观测小组在连续九个清晨记录到水位上升，河岸的泥沙带出现明显外扩。对划行者而言，这意味着浅滩段的走向发生了变化，出发前请以当日水位牌为准。</p>
+            <div class="news-meta">
+              <button class="like-btn" type="button" data-count="64">👍 <span class="num">64</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-link="#journal">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=520&q=65" alt="薄雾中水面反射的春日光影" loading="lazy">
+          <div class="news-body">
+            <span class="tag">同行手记</span>
+            <h3>第一次独自下水，我学到的三件小事</h3>
+            <p>一位同行者在激荡春水的留言板写下：装备不必一次买齐，先确认自己怕不怕冷；出发前告诉家人下水点与撤离点；把速度放慢一半，浪会自己让路。这三句后来被我们贴在了装备库的门口。</p>
+            <div class="news-meta">
+              <button class="like-btn" type="button" data-count="132">👍 <span class="num">132</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-link="#journal">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=520&q=65" alt="春季河畔新绿与浅滩水面" loading="lazy">
+          <div class="news-body">
+            <span class="tag">装备复盘</span>
+            <h3>一套能应对早晚温差的春水穿着方案</h3>
+            <p>清晨水温常低于空气温度，激荡春水建议采用三层思路：贴身速干层、中间保暖层、外层防风防泼水层。上岸后立即更换干爽衣物，比任何对抗寒冷的手段都更有效。</p>
+            <div class="news-meta">
+              <button class="like-btn" type="button" data-count="88">👍 <span class="num">88</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-link="#journal">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=520&q=65" alt="阳光穿过林间映在春水之上" loading="lazy">
+          <div class="news-body">
+            <span class="tag">社群活动</span>
+            <h3>四月水岸清洁日：把垃圾袋也算进装备</h3>
+            <p>激荡春水每月组织一次水岸清洁同行，不设门槛也不排名次，只统计带走垃圾的重量与覆盖岸线长度。上一期的记录是三十七公斤、一点八公里，这些数字会继续更新在春水志里。</p>
+            <div class="news-meta">
+              <button class="like-btn" type="button" data-count="56">👍 <span class="num">56</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-link="#journal">🔗 复制链接</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="stripTitle">
+    <div class="wrap">
+      <div class="strip">
+        <blockquote>
+          “春水不讲道理，它只是按时涨落。我们要做的，是在它涨落之间留下一条干净的路。”
+          <cite>—— 激荡春水 品牌宣言</cite>
+        </blockquote>
+        <a class="btn btn-primary" href="#contact">加入同行计划</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">装备清单</span>
+        <h2 id="gearTitle">激荡春水推荐的基础装备与使用要点</h2>
+        <p>装备不是门槛，而是安全感的来源。以下清单按使用场景划分，均以“轻量、可清洗、可长时间携带”为原则，适合在春水一带的常规行程中使用。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">穿着</span>
+          <h3>分层衣物与备用干衣</h3>
+          <p>春水附近的温差常常超过十度。速干贴身层负责排汗，抓绒或轻羽绒负责保暖，外层选择防风防泼水的薄壳。无论如何，请额外带一套干爽衣物放在防水袋中，上岸后立刻更换。</p>
+        </article>
+        <article class="card">
+          <span class="tag">防护</span>
+          <h3>救生衣与束紧带</h3>
+          <p>无论行进距离多短，上水即穿救生衣是激荡春水的硬性建议。选购时注意胸围贴合度与裆带是否齐全，并学会在陆地上一分钟内完成穿戴与检查，避免在水边临时调整。</p>
+        </article>
+        <article class="card">
+          <span class="tag">收纳</span>
+          <h3>防水袋与密封盒</h3>
+          <p>手机、卡片钥匙、少量现金放入卷口防水袋，药品与创可贴放入硬质密封盒。防水袋使用前请装半袋空气浸水测试，确认封口无渗漏后再装入重要物品。</p>
+        </article>
+        <article class="card">
+          <span class="tag">划行</span>
+          <h3>宽头桨与脚绳</h3>
+          <p>春水中的浅滩段更适合宽头桨，便于在浅水中获得推力。脚绳用于把桨与船体相连，避免松手后追桨带来的被动移动，也能减少桨落水后污染岸边水草的可能。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观察</span>
+          <h3>望远镜与记录本</h3>
+          <p>岸边路线的乐趣在于观察。八倍左右的望远镜足够使用，记录本建议选择防水纸页，用来写下当天的水位、天气与看到的鸟类或植物，这些记录就是最真实的春水日记。</p>
+        </article>
+        <article class="card">
+          <span class="tag">收纳</span>
+          <h3>垃圾袋与折叠夹钳</h3>
+          <p>激荡春水会把垃圾袋列为默认装备。浅滩上容易被忽略的渔线与塑料碎片，用折叠夹钳收集更安全。请把带走的垃圾在山下分类投放，并记录重量，便于社群的公开统计。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于激荡春水的具体疑问</h2>
+        <p>我们把同行者问得最多的几个问题整理在这里，点击即可展开。如果仍有疑问，欢迎在页面底部提交你的问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>完全没有划行经验，能参加激荡春水的活动吗？</summary>
+          <p>可以。激荡春水为新手准备了静水湖泊与岸边观察两类路线，全程有领队随行，单程时长控制在两小时以内。首次参加不需要自带船只，场地提供宽体静水艇与救生衣，行前会安排四十分钟的起步教学与落水上艇练习。</p>
+        </details>
+        <details>
+          <summary>春水的水温偏低，出现抽筋怎么办？</summary>
+          <p>出发前建议充分热身并少量进食。若在水上感到抽筋，先保持艇只稳定，不急于起身，将抽筋部位缓慢拉伸，靠岸后更换干衣并补充含电解质的温水。若情况持续，请立即联系随队领队，不要自行勉强返程。</p>
+        </details>
+        <details>
+          <summary>遇到降雨或水位上涨，行程如何调整？</summary>
+          <p>激荡春水会在出发前一日与当日清晨各公布一次水情判断。遇到降雨或水位超过提示区间时，浅滩类路线将直接关闭，改为堤岸步行或室内水文讲解；已报名者可免费改期，费用顺延至下一场。</p>
+        </details>
+        <details>
+          <summary>如何把春水志的笔记链接分享给朋友？</summary>
+          <p>在春水志的任何一条笔记下方都有复制链接按钮，点击后链接会写入剪贴板并出现提示。你也可以点击卡片上的收藏，收藏状态会保留在当前页面，方便回看时快速定位。</p>
+        </details>
+        <details>
+          <summary>激荡春水是否接受普通同行的投稿？</summary>
+          <p>接受。我们更看重真实的细节而不是精彩的措辞，一篇投稿只需包含水位、天气与至少一个具体的场景片段即可。可以点击页面底部的投稿入口提交，团队会在七个工作日内反馈。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">联系与投稿</span>
+        <h2 id="contactTitle">与激荡春水保持联络</h2>
+        <p>无论是想加入同行计划、预约路线体验，还是想把自己的春水笔记写进春水志，都可以从这里开始。我们也欢迎你提出对路线与装备的建议。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>已公布的活动</h3>
+          <p>每月的第一个周六为水岸清洁日，第三个周六为静水湖面体验日。活动人数控制在三十人以内，报名成功后会在行前两日收到水情更新与集合点说明。</p>
+          <div class="news-meta">
+            <button class="btn btn-primary" type="button" id="signupBtn">预约路线体验</button>
+            <button class="copy-btn" type="button" data-link="#contact">🔗 复制本页链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>把你的春水记录交给我们。可以是一段文字、一张照片，或者两者的组合；不必写完再交，一个尚未结尾的片段同样有价值。</p>
+          <div class="news-meta">
+            <button class="btn btn-soft" type="button" id="contributeBtn">打开投稿入口</button>
+            <button class="btn btn-soft" type="button" id="reportBtn">反馈与举报</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>激荡春水</h4>
+        <p>一个围绕春日水面展开的生活方式品牌。我们记录水位、传递经验、组织同行，并相信激荡春水的魅力来自细节与克制。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#routes">玩法路线</a></li>
+          <li><a href="#journal">春水志</a></li>
+          <li><a href="#gear">装备清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>同行提示</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#routes">水情筛选</a></li>
+          <li><a href="#gear">穿着建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新说明</h4>
+        <p>页面内容于 2026 年 12 月整理更新。激荡春水的路线信息与水位提示会随季节变化持续修订，出行前请以当日公布为准。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 激荡春水 品牌官网 · 保留所有权利</span>
+      <span>春水激荡之间，留下干净的水与长久的记忆。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">加入激荡春水同行计划</h3>
+    <p id="modalDesc">留下联系方式，我们会把下一次活动的水情提示与集合点说明发送给你。</p>
+    <div id="modalFields">
+      <label for="mName">姓名或昵称</label>
+      <input id="mName" type="text" placeholder="如何称呼你">
+      <label for="mPhone">联系方式</label>
+      <input id="mPhone" type="text" placeholder="手机号或邮箱">
+      <label for="mMsg">想说的话（可选）</label>
+      <textarea id="mMsg" placeholder="例如：第一次参加，想了解静水湖面体验日"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-soft" type="button" id="modalCancel">稍后再说</button>
+      <button class="btn btn-primary" type="button" id="modalOk">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"激荡春水",
+  "url":"https://example.com/",
+  "description":"激荡春水品牌官网，专注春日水面生活方式，提供激荡春水玩法路线、装备清单与水文提示。",
+  "foundingDate":"2019",
+  "sameAs":["https://example.com/spring-water"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"激荡春水",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/#routes",
+    "query-input":"required name=query"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 路线搜索 + 类型标签筛选 */
+  var searchInput = document.getElementById('routeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var routeCards = Array.prototype.slice.call(document.querySelectorAll('.route-card'));
+  var routeNote = document.getElementById('routeNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    routeCards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var matchType = (activeFilter === '全部') || (type === activeFilter);
+      var matchKeyword = keyword === '' || text.indexOf(keyword) !== -1;
+      var show = matchType && matchKeyword;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    routeNote.textContent = '共找到 ' + visible + ' 条激荡春水路线';
+    emptyNote.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var current = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = String(current - 1);
+      }else{
+        likeBtn.classList.add('liked');
+        numEl.textContent = String(current + 1);
+        showToast('已为这条激荡春水记录点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      if(favBtn.classList.contains('saved')){
+        favBtn.classList.remove('saved');
+        favBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        favBtn.classList.add('saved');
+        favBtn.textContent = '★ 已收藏';
+        showToast('已收藏，返回本页可快速回看');
+      }
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = location.origin + location.pathname + copyBtn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制：' + link);
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalFields = document.getElementById('modalFields');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalOk = document.getElementById('modalOk');
+
+  function openModal(title, desc, showFields){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalFields.style.display = showFields ? '' : 'none';
+    backdrop.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    backdrop.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  modalCancel.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('signupBtn').addEventListener('click', function(){
+    openModal('加入激荡春水同行计划', '留下联系方式，我们会把下一次活动的水情提示与集合点说明发送给你。', true);
+  });
+  document.getElementById('contributeBtn').addEventListener('click', function(){
+    openModal('提交春水投稿', '把你的春水记录交给我们：水位、天气，再加上一个具体的场景片段即可。', true);
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈与举报', '如果发现路线信息不准确、图片不符或内容重复，欢迎在此说明，我们会在三个工作日内核实。', true);
+  });
+  modalOk.addEventListener('click', function(){
+    closeModal();
+    showToast('已收到，感谢你与激荡春水保持联络');
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+              </html>
