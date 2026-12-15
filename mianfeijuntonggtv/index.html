@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费军同gtv_军同gtv影视网站_军同gtv推荐榜单</title>
+<meta name="description" content="免费军同gtv主题站，汇总军同gtv影视内容推荐、分类导航、评分榜单与观看指南，帮助用户快速了解军同gtv资源与使用体验。">
+<meta name="keywords" content="免费军同gtv,军同gtv影视网站,军同gtv推荐榜单">
+<link rel="canonical" href="https://www.juntonggtv.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费军同gtv",
+  "url":"https://www.juntonggtv.example/",
+  "description":"免费军同gtv主题站，汇总军同gtv影视内容推荐、分类导航、评分榜单与观看指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.juntonggtv.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --accent:#e0702f;
+  --bg:#f3f6fa;
+  --surface:#ffffff;
+  --ink:#1b2430;
+  --muted:#5c6b7c;
+  --line:#dbe3ec;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,40,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:clamp(1.05rem,2.2vw,1.4rem);font-weight:800;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand);color:#fff;text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;margin-left:auto;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:520px;padding-bottom:.6rem}
+  .nav a{border-radius:9px;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+}
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#123a5e 0%,#1f4e79 45%,#2f7fb8 100%);
+  color:#eaf2fa;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(224,112,47,.35),transparent 70%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);color:#fff;margin-bottom:.5em}
+.hero p{color:#cfe0f0;max-width:46ch}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#ffd9a8;padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:0;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,112,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,112,47,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-card li{display:flex;justify-content:space-between;font-size:.9rem;color:#d7e6f4;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.5rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+}
+/* section */
+section{padding:clamp(2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+/* filter */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{border:0;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,184,.15)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;color:var(--muted);padding:1.5rem;text-align:center;background:var(--surface);border-radius:var(--radius);border:1px dashed var(--line)}
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,40,70,.14)}
+.card-thumb{position:relative;aspect-ratio:16/9;background:#dde7f1;overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,58,94,.85);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1;margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.7rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.22rem .65rem;font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee2;border-color:var(--accent);color:var(--accent);font-weight:600}
+.icon-btn.saved{background:#e6f1fa;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.spacer{margin-left:auto}
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feature{
+  background:var(--surface);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  transition:border-color .2s,transform .2s;
+}
+.feature:hover{border-color:var(--brand-2);transform:translateY(-3px)}
+.feature .num{
+  width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.05rem}
+.feature p{font-size:.9rem;color:var(--muted);margin:0}
+/* article */
+.article-wrap{display:grid;grid-template-columns:1.8fr 1fr;gap:2rem}
+.article{
+  background:var(--surface);border-radius:var(--radius);border:1px solid var(--line);
+  padding:clamp(1.2rem,2.5vw,2rem);box-shadow:var(--shadow);
+}
+.article p{color:#33414f}
+.article h2{margin-top:1.4rem}
+.article h3{margin-top:1.2rem;color:var(--brand)}
+.quote{
+  border-left:4px solid var(--accent);background:#fdf4ec;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;
+  color:#6a4630;margin:1.2rem 0;font-size:.93rem;
+}
+.aside-card{
+  background:var(--surface);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.2rem;
+}
+.aside-card h3{font-size:1rem;color:var(--brand)}
+.rank-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.rank-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;padding-bottom:.7rem;border-bottom:1px dashed var(--line)}
+.rank-list li:last-child{border-bottom:0;padding-bottom:0}
+.rank-num{
+  flex:0 0 24px;height:24px;border-radius:6px;background:#e6f1fa;color:var(--brand);
+  font-weight:700;font-size:.8rem;display:grid;place-items:center;
+}
+@media (max-width:900px){
+  .article-wrap{grid-template-columns:1fr}
+}
+/* faq */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;
+  background:linear-gradient(135deg,#123a5e,#2f7fb8);border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);color:#eaf2fa;
+}
+.stat{text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:#fff;line-height:1.2}
+.stat span{font-size:.86rem;color:#c3d7ea}
+/* contact */
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,2.5vw,2rem);box-shadow:var(--shadow)}
+.contact p{color:var(--muted)}
+.contact-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+/* footer */
+.site-footer{background:#0f2c47;color:#b9cbde;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-grid a{color:#b9cbde}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa8c0}
+@media (max-width:720px){
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+}
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#123a5e;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:98;box-shadow:0 8px 22px rgba(20,40,70,.3);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+:focus-visible{outline:3px solid rgba(224,112,47,.6);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">免费军同<span>gtv</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#ranking">推荐榜单</a>
+      <a href="#guide">观看指南</a>
+      <a href="#review">内容点评</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">更新于 2026 年 12 月 3 日</span>
+        <h1>免费军同gtv：一站式影视内容发现与体验</h1>
+        <p>围绕免费军同gtv这一主题，我们整理了类型导航、评分榜单、观看指南与实用问答，帮助你在繁杂的信息中找到结构清晰、阅读顺畅的内容入口，也让每一次浏览都更有方向感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看本期榜单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热度速览">
+        <h3>本周热度速览</h3>
+        <ul>
+          <li><span>军同gtv精选专题</span><span>128 条</span></li>
+          <li><span>新增加入榜单</span><span>36 条</span></li>
+          <li><span>用户平均评分</span><span>8.7 分</span></li>
+          <li><span>热门分类标签</span><span>12 个</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Ranking</div>
+        <h2>免费军同gtv 推荐榜单</h2>
+        <p>以下内容按类型标签与用户关注度排列，支持关键词搜索与标签筛选，点击卡片下方的按钮可进行点赞或收藏，操作结果会即时显示。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索军同gtv条目关键词，如 悬疑、都市、纪实" aria-label="搜索军同gtv条目">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="剧情">剧情</button>
+          <button class="tag" data-tag="纪实">纪实</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="都市">都市</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="剧情" data-title="军同gtv 光影纪事主题季">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv01/640/360" alt="免费军同gtv 光影纪事主题季封面图">
+            <span class="card-tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 光影纪事主题季</h3>
+            <p>以长线叙事串联人物命运，节奏舒缓而有层次，适合喜欢慢热剧情与细节铺陈的观众。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.9</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-title="军同gtv 城市观察手册">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv02/640/360" alt="免费军同gtv 城市观察手册纪实内容封面">
+            <span class="card-tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 城市观察手册</h3>
+            <p>从街巷日常到行业现场，以平实镜头记录真实状态，信息密度高，适合作为背景了解材料。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.6</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="军同gtv 午夜档案抽帧">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv03/640/360" alt="免费军同gtv 午夜档案抽帧悬疑内容封面">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 午夜档案抽帧</h3>
+            <p>线索逐层埋设，反转集中在后段，画面色调偏冷，适合集中注意力观看并复盘细节。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="154">♡ <span>154</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 9.1</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="军同gtv 通勤十分钟">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv04/640/360" alt="免费军同gtv 通勤十分钟都市内容封面">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 通勤十分钟</h3>
+            <p>单集篇幅短、信息集中，适合碎片时间快速浏览，主题贴近日常话题与轻量评论。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="87">♡ <span>87</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.3</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="军同gtv 季风来信">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv05/640/360" alt="免费军同gtv 季风来信剧情内容封面">
+            <span class="card-tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 季风来信</h3>
+            <p>以书信式结构推进情节，情感表达克制，人物关系在多次往返中逐步清晰。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="111">♡ <span>111</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.7</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-title="军同gtv 手艺人现场">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv06/640/360" alt="免费军同gtv 手艺人现场纪实内容封面">
+            <span class="card-tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 手艺人现场</h3>
+            <p>记录工艺步骤与工具细节，讲述长期坚持背后的选择，画面朴素但耐看。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="73">♡ <span>73</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.5</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="军同gtv 无声证人">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv07/640/360" alt="免费军同gtv 无声证人悬疑内容封面">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 无声证人</h3>
+            <p>以证词与时间线为核心结构，人物动机含蓄，适合喜欢推理与对照观看的朋友。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="142">♡ <span>142</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.8</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="军同gtv 街角杂谈局">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gtv08/640/360" alt="免费军同gtv 街角杂谈局都市内容封面">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>军同gtv 街角杂谈局</h3>
+            <p>话题偏生活化，节奏轻快，适合作为放松时的选择，内容观点表达较为直接。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-count="64">♡ <span>64</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <span class="spacer">评分 8.2</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Guide</div>
+        <h2>免费军同gtv 观看与使用指南</h2>
+        <p>为了让检索与筛选更高效，我们总结了四类常见使用场景。无论你是第一次接触还是已形成固定习惯，都可以按步骤找到适合自己的路径。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">1</div>
+          <h3>明确内容方向</h3>
+          <p>先确定自己偏好的类型，如剧情、纪实或悬疑，再结合当期榜单排序，可以显著减少无效浏览时间。</p>
+        </div>
+        <div class="feature">
+          <div class="num">2</div>
+          <h3>善用标签筛选</h3>
+          <p>标签是内容的结构化入口，把多个标签交替使用，能拼出更清晰的内容地图，也便于对比不同风格。</p>
+        </div>
+        <div class="feature">
+          <div class="num">3</div>
+          <h3>记录个人偏好</h3>
+          <p>通过收藏与点赞标记喜欢的条目，下次进入页面时可优先回顾，形成稳定的个人内容清单。</p>
+        </div>
+        <div class="feature">
+          <div class="num">4</div>
+          <h3>关注更新节奏</h3>
+          <p>榜单与专题按周期刷新，建议每周固定时间回访一次，避免错过新加入的高评分内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="container article-wrap">
+      <article class="article">
+        <h2>关于军同gtv 的内容观察与点评</h2>
+        <p>免费军同gtv 主题内容在近年呈现出明显的结构化趋势。过去用户更多依赖零散链接或口耳相传，如今则更看重分类是否清晰、说明是否完整、检索是否顺手。一个主题站点的价值，往往不在于堆积数量，而在于是否能把信息组织成可读、可比、可判断的形态。</p>
+
+        <h3>选题方向的多样性</h3>
+        <p>从内容类型看，剧情向条目更强调人物关系与叙事节奏，纪实向条目侧重现场与细节，悬疑向条目依赖结构设计，都市向条目则贴近日常生活话题。四种类型各有受众，也各自形成较为稳定的评价维度。我们在整理军同gtv 推荐榜单时，会综合画面质感、信息密度、节奏安排与整体完成度进行评分。</p>
+
+        <div class="quote">一条好的内容条目，通常在第一分钟就能交代清楚主题、风格与观看预期，让用户迅速判断是否继续投入时间。</div>
+
+        <h3>评价维度的建立</h3>
+        <p>评分不应只看单一指标。我们采用多维度加权的方式：内容完整度约占三成，节奏与可看性约占三成，画面与声音表现约占两成，观众反馈约占两成。这样的权重安排减少了主观偏好的放大效应，也让榜单排序更接近多数人的真实感受。</p>
+
+        <h3>常见误区与提醒</h3>
+        <p>部分用户在搜索免费军同gtv 相关内容时，容易被标题夸张、描述空洞的条目吸引，结果观看体验与预期差距较大。建议优先查看带分类标签、有明确简介、有稳定评分的条目；同时注意页面更新日期，较早的内容可能已不适应新的使用环境。理性判断来源与描述，是提升体验的基础。</p>
+
+        <h3>面向未来的优化方向</h3>
+        <p>随着屏幕形态与网络条件的变化，内容页面需要更好地适配手机、平板与桌面等不同终端。响应式布局、清晰的锚点导航、可折叠的常见问题模块，都是提升易用性的关键。我们也计划在后续版本中增加更多筛选维度，让军同gtv 相关内容的发现过程更顺滑。</p>
+
+        <h3>使用者体验小结</h3>
+        <p>整体来看，一个成熟的军同gtv 内容集合应当具备三点：分类清楚、说明可信、操作顺手。分类清楚解决“找什么”的问题，说明可信解决“值不值得看”的问题，操作顺手解决“如何快速完成”的问题。三者结合，才能让免费军同gtv 这一主题真正具备长期参考价值。</p>
+      </article>
+
+      <aside>
+        <div class="aside-card">
+          <h3>热度排行速览</h3>
+          <ol class="rank-list">
+            <li><span class="rank-num">1</span><span>午夜档案抽帧 · 评分 9.1</span></li>
+            <li><span class="rank-num">2</span><span>光影纪事主题季 · 评分 8.9</span></li>
+            <li><span class="rank-num">3</span><span>无声证人 · 评分 8.8</span></li>
+            <li><span class="rank-num">4</span><span>季风来信 · 评分 8.7</span></li>
+            <li><span class="rank-num">5</span><span>城市观察手册 · 评分 8.6</span></li>
+          </ol>
+        </div>
+        <div class="aside-card">
+          <h3>本期关键词</h3>
+          <p style="font-size:.9rem;color:var(--muted);margin:0">免费军同gtv、军同gtv影视网站、军同gtv推荐榜单、分类导航、评分体系、观看指南。以上词汇贯穿全站页面，便于检索与理解。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><strong>128</strong><span>本期精选条目</span></div>
+        <div class="stat"><strong>12</strong><span>分类标签数量</span></div>
+        <div class="stat"><strong>8.7</strong><span>平均用户评分</span></div>
+        <div class="stat"><strong>36</strong><span>新晋榜单内容</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>免费军同gtv 常见问题</h2>
+        <p>点击问题可展开查看解答，内容围绕检索方式、评分标准与使用建议展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何更快找到适合自己的军同gtv 内容？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>建议先使用标签筛选确定类型，再结合搜索框输入关键词缩小范围。若仍不确定，可参考热度排行，从评分较高的条目开始浏览，通常能更快建立对内容风格的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>榜单评分是如何形成的？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>评分采用多维度加权方式，综合内容完整度、节奏可看性、画面声音表现以及观众反馈，尽量减少单一偏好带来的偏差，并定期根据最新情况调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>页面上的收藏与点赞有什么用？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>收藏用于标记你感兴趣的条目，便于下次快速回顾；点赞会即时反映热度变化。这些操作仅在当前页面生效，刷新后状态会重置，属于体验性功能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>内容榜单多久更新一次？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>榜单通常按周更新，热门条目会提高复核频率。遇到集中反馈时，也会进行临时调整，确保排序更贴近真实体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>移动端浏览体验如何保证？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>页面采用响应式布局与弹性图片，在手机、平板和桌面端均可自适应显示，导航在窄屏下自动折叠为菜单按钮，便于单手操作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact">
+        <h2>关于本页与联系</h2>
+        <p>本页为免费军同gtv 主题信息整合页面，内容用于展示分类导航、推荐榜单、观看指南与常见问题，帮助访问者获得更清晰的浏览路径。我们重视内容结构与阅读体验，欢迎通过以下方式反馈建议或提供线索。</p>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+          <a class="btn btn-ghost" style="background:#eef3f9;color:var(--brand);border:1px solid var(--line)" href="mailto:service@juntonggtv.example">发送邮件反馈</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>免费军同gtv</h4>
+        <p style="font-size:.9rem;color:#a8bdd2;margin:0">围绕军同gtv影视网站与推荐榜单进行内容整理与点评，持续优化分类结构与阅读体验，为不同终端用户提供清晰稳定的信息入口。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#ranking">推荐榜单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#review">内容点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>免费军同gtv</li>
+          <li>军同gtv影视网站</li>
+          <li>军同gtv推荐榜单</li>
+          <li>分类导航与评分</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费军同gtv · 内容仅作信息整合与体验展示</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tag = card.getAttribute('data-tag');
+      var matchTag = currentTag === 'all' || tag === currentTag;
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      span.textContent = liked ? base + 1 : base;
+      likeBtn.setAttribute('data-count', liked ? base + 1 : base);
+      if(liked) likeBtn.setAttribute('data-count', base + 1);
+      else likeBtn.setAttribute('data-count', base);
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
